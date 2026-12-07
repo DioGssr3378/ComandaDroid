@@ -1,0 +1,15 @@
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+*.jks
+*.keystore
+.DS_Store
+
+# Local private backups / signing material
+*.tar
+*.tar.gz
+*.keystore
+*.jks
+*.b64
