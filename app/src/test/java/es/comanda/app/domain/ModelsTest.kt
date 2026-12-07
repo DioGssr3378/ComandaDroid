@@ -17,4 +17,15 @@ class ModelsTest {
     @Test fun consumptionExact(){val o=Order().add(beer,2);val id=o.lines.first().id;val result=splitConsumption(o,3,listOf(Allocation(id,1,listOf(0)),Allocation(id,1,listOf(0,1,2))));assertTrue(result.complete);assertEquals(listOf(520L,130L,130L),result.amounts);assertEquals(o.total,result.amounts.sum())}
     @Test(expected=IllegalArgumentException::class) fun overAllocation(){val o=Order().add(beer);splitConsumption(o,2,listOf(Allocation(o.lines.first().id,2,listOf(0))))}
     @Test(expected=IllegalArgumentException::class) fun invalidPrice(){parsePrice("3.1415")}
+    @Test fun differentialReplay(){
+        val o=Order().add(beer).add(Product(name="Agua",price=280));val n=o.quantity(o.lines.first().id,2)
+        val r=n.history.last();assertEquals(1,r.before.size);assertEquals(1,r.after.size)
+        assertEquals(o.lines,r.restoreBefore(n.lines));assertEquals(n.lines,r.restoreAfter(o.lines))
+        val initial=n.history.asReversed().fold(n.lines){l,rev->rev.restoreBefore(l)}
+        assertTrue(initial.isEmpty());assertEquals(n.lines,n.history.fold(initial){l,rev->rev.restoreAfter(l)})
+    }
+    @Test fun compactLegacy(){val o=Order().add(beer).add(Product(name="Agua"));val n=o.quantity(o.lines.first().id,0);val r=Revision(1,1,"v1",o.lines,n.lines).compact();assertEquals(o.lines,r.restoreBefore(n.lines));assertEquals(n.lines,r.restoreAfter(o.lines));assertEquals(r,r.compact())}
+    @Test fun archiveRetention(){val o=Order().add(beer).register().change("Archivar"){it.copy(archived=true)};assertFalse(o.canExpire(o.archivedAt!!+ARCHIVE_RETENTION_MS-1));assertTrue(o.canExpire(o.archivedAt!!+ARCHIVE_RETENTION_MS));assertFalse(o.change("Reabrir"){it.copy(archived=false)}.canExpire(Long.MAX_VALUE));val p=Order().add(beer).change("Archivar"){it.copy(archived=true)};assertFalse(p.canExpire(p.archivedAt!!+ARCHIVE_RETENTION_MS))}
+    @Test fun cataloguePreservesEdits(){val old=Product(id="c115",name="Cortado",price=190,favorite=true,aliases="mi alias");val seed=Product(id="c115",name="Café cortado",family=COFFEE_BASE);val m=mergeCatalog(listOf(old),listOf(seed));assertEquals(190L,m.single().price);assertTrue(m.single().favorite);assertEquals(COFFEE_BASE,m.single().family);assertEquals(m,mergeCatalog(m,listOf(seed)))}
+    @Test fun coffeeSharedPrice(){val parent=Product(id=COFFEE_BASE,name="Café",price=180);val v=Product(name="Café solo",family=COFFEE_BASE);assertEquals(180L,effectiveProduct(v,parent).price);assertEquals(250L,effectiveProduct(v.copy(price=250),parent).price)}
 }
