@@ -1,0 +1,37 @@
+OK · céntimos exactos
+OK · división con resto
+OK · precio desconocido
+OK · precio cero explícito
+OK · precio histórico
+OK · modificadores distintos
+OK · registro parcial
+OK · retirada registrada
+OK · confirmar retirada conserva auditoría
+OK · edición registrada crea alta y retirada
+OK · separar unidad
+OK · duplicación sin estado registrado
+OK · buscar por alias
+OK · buscar sin tilde
+OK · búsqueda tolerante
+OK · reparto por consumo
+OK · rechazar asignación duplicada
+OK · diferencial no copia líneas intactas
+OK · reconstrucción con eliminación intermedia
+OK · reordenación pura
+OK · migrar revisión v1
+OK · reproducir historia entera ida y vuelta
+OK · deshacer conserva las otras líneas
+OK · no deshacer confirmación TPV
+OK · archivado guarda fecha y metadatos
+OK · pendientes no caducan
+OK · reapertura reinicia plazo
+OK · café hereda precio y admite excepción
+OK · variante mantiene precio histórico
+OK · actualizar catálogo sin perder personalización
+OK · preservar producto renombrado
+OK · ocultar genérico sin borrar precio
+OK · buscar sobre índice reutilizable
+OK · no duplicar refresco personalizado
+OK · alias conservados sin repetir
+OK · rechazar decimales excesivos
+36/36 comprobaciones aprobadas

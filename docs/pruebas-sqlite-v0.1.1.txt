@@ -1,0 +1,6 @@
+OK · migración DDL preserva filas y metadatos
+OK · arranque solo consulta activas
+OK · paginación 30/30/5, filtros y búsqueda vacía
+OK · caducidad protege pendientes, activas, recientes y papelera; cascada de frecuencias
+OK · seis índices explícitos de órdenes más clave primaria
+5/5 comprobaciones SQLite aprobadas (no sustituye la validación Room en Android).
