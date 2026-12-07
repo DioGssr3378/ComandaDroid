@@ -244,7 +244,7 @@
     "name": "Mahou 5 Estrellas · 1/5",
     "category": "Cervezas",
     "price": 295,
-    "aliases": "mahou tercio quinto",
+    "aliases": "mahou quinto 1/5",
     "favorite": false
   },
   {
@@ -252,7 +252,7 @@
     "name": "Mahou 5 Estrellas · 1/3",
     "category": "Cervezas",
     "price": 390,
-    "aliases": "mahou tercio quinto",
+    "aliases": "mahou tercio 1/3",
     "favorite": true
   },
   {
@@ -637,7 +637,8 @@
     "category": "Refrescos",
     "price": 340,
     "aliases": "refresco",
-    "favorite": false
+    "favorite": false,
+    "hidden": true
   },
   {
     "id": "c081",
@@ -873,10 +874,10 @@
   },
   {
     "id": "c110",
-    "name": "Coca-Cola",
+    "name": "Coca-Cola original",
     "category": "Refrescos",
     "price": 340,
-    "aliases": "coca cola",
+    "aliases": "coca cola normal original",
     "favorite": false
   },
   {
@@ -885,7 +886,8 @@
     "category": "Refrescos",
     "price": 340,
     "aliases": "",
-    "favorite": false
+    "favorite": false,
+    "hidden": true
   },
   {
     "id": "c112",
@@ -913,27 +915,30 @@
   },
   {
     "id": "c115",
-    "name": "Cortado",
+    "name": "Café cortado",
     "category": "Cafés e infusiones",
     "price": null,
-    "aliases": "cort",
-    "favorite": true
+    "aliases": "cort cortado",
+    "favorite": true,
+    "family": "coffee-base"
   },
   {
     "id": "c116",
-    "name": "Espresso",
+    "name": "Café solo",
     "category": "Cafés e infusiones",
     "price": null,
-    "aliases": "expreso espeso",
-    "favorite": true
+    "aliases": "espresso expreso espeso solo",
+    "favorite": true,
+    "family": "coffee-base"
   },
   {
     "id": "c117",
     "name": "Café con leche",
     "category": "Cafés e infusiones",
     "price": null,
-    "aliases": "",
-    "favorite": true
+    "aliases": "cafe leche con leche",
+    "favorite": true,
+    "family": "coffee-base"
   },
   {
     "id": "c118",
@@ -957,7 +962,8 @@
     "category": "Cervezas",
     "price": null,
     "aliases": "",
-    "favorite": true
+    "favorite": true,
+    "hidden": true
   },
   {
     "id": "c121",
@@ -965,7 +971,8 @@
     "category": "Cervezas",
     "price": null,
     "aliases": "",
-    "favorite": false
+    "favorite": false,
+    "hidden": true
   },
   {
     "id": "c122",
@@ -974,5 +981,267 @@
     "price": null,
     "aliases": "zumo tom",
     "favorite": true
+  },
+  {
+    "id": "soft-zero",
+    "name": "Coca-Cola Zero",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "coca zero",
+    "favorite": false
+  },
+  {
+    "id": "soft-zero-zero",
+    "name": "Coca-Cola Zero Zero",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "coca zero zero 00 sin cafeina",
+    "favorite": false
+  },
+  {
+    "id": "soft-light",
+    "name": "Coca-Cola Light",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "coca light",
+    "favorite": false
+  },
+  {
+    "id": "soft-fanta-naranja",
+    "name": "Fanta Naranja",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "fanta naranja",
+    "favorite": false
+  },
+  {
+    "id": "soft-fanta-limon",
+    "name": "Fanta Limón",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "fanta limon",
+    "favorite": false
+  },
+  {
+    "id": "soft-sprite",
+    "name": "Sprite",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "soft-trina",
+    "name": "Trina",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "trinaranjus",
+    "favorite": false
+  },
+  {
+    "id": "soft-tonica",
+    "name": "Tónica",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "tonica schweppes",
+    "favorite": false
+  },
+  {
+    "id": "soft-schweppes-limon",
+    "name": "Schweppes Limón",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "schweppes limon",
+    "favorite": false
+  },
+  {
+    "id": "soft-schweppes-naranja",
+    "name": "Schweppes Naranja",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "schweppes naranja",
+    "favorite": false
+  },
+  {
+    "id": "soft-bitter-kas",
+    "name": "Bitter Kas",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "bitter kas",
+    "favorite": false
+  },
+  {
+    "id": "soft-ginger-ale",
+    "name": "Ginger Ale",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "ginger",
+    "favorite": false
+  },
+  {
+    "id": "soft-fuze-tea",
+    "name": "Fuze Tea",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "fuze tea",
+    "favorite": false
+  },
+  {
+    "id": "soft-aquarius-limon",
+    "name": "Aquarius Limón",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "aquarius limon",
+    "favorite": false
+  },
+  {
+    "id": "soft-aquarius-naranja",
+    "name": "Aquarius Naranja",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "aquarius naranja",
+    "favorite": false
+  },
+  {
+    "id": "soft-mosto",
+    "name": "Mosto",
+    "category": "Refrescos",
+    "price": null,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "coffee-base",
+    "name": "Café",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "cafe cafes",
+    "favorite": true
+  },
+  {
+    "id": "coffee-largo",
+    "name": "Café largo",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "largo",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-americano",
+    "name": "Café americano",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "americano",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-ristretto",
+    "name": "Café ristretto",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "ristretto",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-doble",
+    "name": "Café doble",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "doble cafe",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-manchado",
+    "name": "Café manchado",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "manchado",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-bombon",
+    "name": "Café bombón",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "bombon",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-hielo",
+    "name": "Café con hielo",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "cafe hielo",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-carajillo",
+    "name": "Carajillo",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "carajillo",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-belmonte",
+    "name": "Belmonte",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "belmonte",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-irlandes",
+    "name": "Café irlandés",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "irlandes",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-orujo",
+    "name": "Café con crema de orujo",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "cafe orujo crema",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-baileys",
+    "name": "Café con Baileys",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "cafe baileys crema",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-desc-maquina",
+    "name": "Descafeinado de máquina",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "descafeinado maquina",
+    "favorite": false,
+    "family": "coffee-base"
+  },
+  {
+    "id": "coffee-desc-sobre",
+    "name": "Descafeinado de sobre",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "descafeinado sobre",
+    "favorite": false,
+    "family": "coffee-base"
   }
 ]
