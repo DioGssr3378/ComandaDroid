@@ -1,0 +1,19 @@
+OK ? c?ntimos exactos
+OK ? divisi?n con resto
+OK ? precio desconocido
+OK ? precio cero expl?cito
+OK ? precio hist?rico
+OK ? modificadores distintos
+OK ? registro parcial
+OK ? retirada registrada
+OK ? confirmar retirada conserva auditor?a
+OK ? edici?n registrada crea alta y retirada
+OK ? separar unidad
+OK ? duplicaci?n sin estado registrado
+OK ? buscar por alias
+OK ? buscar sin tilde
+OK ? b?squeda tolerante
+OK ? reparto por consumo
+OK ? rechazar asignaci?n duplicada
+OK ? rechazar decimales excesivos
+18/18 comprobaciones aprobadas

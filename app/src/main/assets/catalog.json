@@ -1,0 +1,978 @@
+[
+  {
+    "id": "c001",
+    "name": "Revolconas",
+    "category": "Raciones",
+    "price": 990,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c002",
+    "name": "Revolconas con Huevo",
+    "category": "Raciones",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c003",
+    "name": "Champiñones",
+    "category": "Raciones",
+    "price": 990,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c004",
+    "name": "Pimientos de Padrón",
+    "category": "Raciones",
+    "price": 1090,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c005",
+    "name": "Croquetas de Jamón",
+    "category": "Raciones",
+    "price": 1190,
+    "aliases": "croq",
+    "favorite": false
+  },
+  {
+    "id": "c006",
+    "name": "Ensaladilla",
+    "category": "Raciones",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c007",
+    "name": "Solomillo",
+    "category": "Carnes",
+    "price": 2590,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c008",
+    "name": "Tortilla de Patata",
+    "category": "Raciones",
+    "price": 1490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c009",
+    "name": "Gambas al Ajillo",
+    "category": "Pescados y mariscos",
+    "price": 1690,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c010",
+    "name": "Torreznos al Horno",
+    "category": "Carnes",
+    "price": 1490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c011",
+    "name": "Ensalada",
+    "category": "Raciones",
+    "price": 1190,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c012",
+    "name": "Boquerones Fritos Abiertos",
+    "category": "Pescados y mariscos",
+    "price": 1190,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c013",
+    "name": "Merluza",
+    "category": "Pescados y mariscos",
+    "price": 1890,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c014",
+    "name": "Jamón Ibérico de Bellota",
+    "category": "Embutidos y quesos",
+    "price": 2490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c015",
+    "name": "Chorizo a la Sidra",
+    "category": "Carnes",
+    "price": 1190,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c016",
+    "name": "Calamares",
+    "category": "Pescados y mariscos",
+    "price": 1490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c017",
+    "name": "Pulpo a la Gallega",
+    "category": "Pescados y mariscos",
+    "price": 2490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c018",
+    "name": "Morcilla de Burgos",
+    "category": "Carnes",
+    "price": 1190,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c019",
+    "name": "Boquerones en Vinagre",
+    "category": "Pescados y mariscos",
+    "price": 1190,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c020",
+    "name": "Pimientos del Piquillo con Ventresca",
+    "category": "Raciones",
+    "price": 1490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c021",
+    "name": "Queso Manchego",
+    "category": "Embutidos y quesos",
+    "price": 1550,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c022",
+    "name": "Lomo Ibérico de Bellota",
+    "category": "Embutidos y quesos",
+    "price": 2290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c023",
+    "name": "Aceitunas",
+    "category": "Raciones",
+    "price": 320,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c024",
+    "name": "Chorizo Ibérico de Bellota",
+    "category": "Embutidos y quesos",
+    "price": 1590,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c025",
+    "name": "Jamón y Queso",
+    "category": "Embutidos y quesos",
+    "price": 1990,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c026",
+    "name": "Queso y Chorizo",
+    "category": "Embutidos y quesos",
+    "price": 1550,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c027",
+    "name": "Queso, Jamón, Chorizo y Lomo",
+    "category": "Embutidos y quesos",
+    "price": 1840,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c028",
+    "name": "Blíster para llevar · Jamón 100% Ibérico D.O. Los Pedroches",
+    "category": "Embutidos y quesos",
+    "price": 2870,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c029",
+    "name": "Jarra de Sangría",
+    "category": "Sangría",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c030",
+    "name": "Tarta de Queso",
+    "category": "Postres",
+    "price": 590,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c031",
+    "name": "Mahou 5 Estrellas · 1/5",
+    "category": "Cervezas",
+    "price": 295,
+    "aliases": "mahou tercio quinto",
+    "favorite": false
+  },
+  {
+    "id": "c032",
+    "name": "Mahou 5 Estrellas · 1/3",
+    "category": "Cervezas",
+    "price": 390,
+    "aliases": "mahou tercio quinto",
+    "favorite": true
+  },
+  {
+    "id": "c033",
+    "name": "Mahou sin gluten · 1/3",
+    "category": "Cervezas",
+    "price": 430,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c034",
+    "name": "Mahou Maestra Tostada",
+    "category": "Cervezas",
+    "price": 410,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c035",
+    "name": "Cava Codorniu Brut 1551 · 3/4",
+    "category": "Cava",
+    "price": 1990,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c036",
+    "name": "Cava Codorniu Brut 1551 · 20 cl",
+    "category": "Cava",
+    "price": 710,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c037",
+    "name": "Malleolus",
+    "category": "Tintos",
+    "price": 6890,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c038",
+    "name": "Vega Sicilia Valbuena",
+    "category": "Tintos",
+    "price": 29500,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c039",
+    "name": "San Vicente Rioja",
+    "category": "Tintos",
+    "price": 8500,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c040",
+    "name": "Protos Gran Reserva",
+    "category": "Tintos",
+    "price": 6900,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c041",
+    "name": "Ribera Buró",
+    "category": "Tintos",
+    "price": 2900,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c042",
+    "name": "Viña Real Reserva",
+    "category": "Tintos",
+    "price": 3900,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c043",
+    "name": "Cune Rioja Crianza · 3/8",
+    "category": "Tintos",
+    "price": 890,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c044",
+    "name": "Cune Reserva",
+    "category": "Tintos",
+    "price": 2390,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c045",
+    "name": "Imperial",
+    "category": "Tintos",
+    "price": 5900,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c046",
+    "name": "Viña Ardanza Reserva",
+    "category": "Tintos",
+    "price": 4900,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c047",
+    "name": "Viña Tondonia",
+    "category": "Tintos",
+    "price": 5900,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c048",
+    "name": "Pesquera",
+    "category": "Tintos",
+    "price": 5500,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c049",
+    "name": "Muga",
+    "category": "Tintos",
+    "price": 3900,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c050",
+    "name": "Faustino V Reserva · 3/4",
+    "category": "Tintos",
+    "price": 2490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c051",
+    "name": "Azabache Rioja",
+    "category": "Tintos",
+    "price": 2190,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c052",
+    "name": "Peñalosa Ribera del Duero (Tinto Roble)",
+    "category": "Tintos",
+    "price": 1990,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c053",
+    "name": "Faustino VII · 3/4",
+    "category": "Tintos",
+    "price": 1890,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c054",
+    "name": "Laxas Albariño",
+    "category": "Blancos",
+    "price": 2400,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c055",
+    "name": "Bágoa do Miño",
+    "category": "Blancos",
+    "price": 2700,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c056",
+    "name": "Peñalosa Verdejo",
+    "category": "Blancos",
+    "price": 1990,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c057",
+    "name": "Protos Verdejo",
+    "category": "Blancos",
+    "price": 3300,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c058",
+    "name": "Muga 2017 Blanco",
+    "category": "Blancos",
+    "price": 2190,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c059",
+    "name": "Cune Semidulce",
+    "category": "Blancos",
+    "price": 1730,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c060",
+    "name": "Tio Pepe",
+    "category": "Jerez y generosos",
+    "price": 1990,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c061",
+    "name": "Solera 1847",
+    "category": "Jerez y generosos",
+    "price": 1990,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c062",
+    "name": "Jarra de Rioja",
+    "category": "Tintos",
+    "price": 1300,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c063",
+    "name": "Vaso de Sangría",
+    "category": "Sangría",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c064",
+    "name": "Vaso de Rioja",
+    "category": "Tintos",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c065",
+    "name": "Vaso de Ribera",
+    "category": "Tintos",
+    "price": 350,
+    "aliases": "tinto ribera rivera",
+    "favorite": true
+  },
+  {
+    "id": "c066",
+    "name": "Vaso de Albariño",
+    "category": "Blancos",
+    "price": 390,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c067",
+    "name": "Vaso de Rueda",
+    "category": "Blancos",
+    "price": 320,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c068",
+    "name": "Vaso Rioja Crianza",
+    "category": "Tintos",
+    "price": 370,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c069",
+    "name": "Copa de Jerez",
+    "category": "Jerez y generosos",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c070",
+    "name": "Copa Manzanilla",
+    "category": "Jerez y generosos",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c071",
+    "name": "Botella Cava 1551",
+    "category": "Cava",
+    "price": 1990,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c072",
+    "name": "Benjamín Cava 1551",
+    "category": "Cava",
+    "price": 710,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c073",
+    "name": "Cerveza 1/3",
+    "category": "Cervezas",
+    "price": 390,
+    "aliases": "tercio mahou",
+    "favorite": false
+  },
+  {
+    "id": "c074",
+    "name": "Cerveza 1/5",
+    "category": "Cervezas",
+    "price": 295,
+    "aliases": "quinto mahou",
+    "favorite": false
+  },
+  {
+    "id": "c075",
+    "name": "Cerveza sin alcohol",
+    "category": "Cervezas",
+    "price": 410,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c076",
+    "name": "Tinto de verano",
+    "category": "Consumiciones",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c077",
+    "name": "Sidra",
+    "category": "Consumiciones",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c078",
+    "name": "Vermouth",
+    "category": "Consumiciones",
+    "price": 390,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c079",
+    "name": "Clara",
+    "category": "Cervezas",
+    "price": 350,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c080",
+    "name": "Refrescos (Coca-Cola, Schweppes, Nestea…)",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "refresco",
+    "favorite": false
+  },
+  {
+    "id": "c081",
+    "name": "Zumos (Naranja, Piña, Melocotón…)",
+    "category": "Zumos",
+    "price": 340,
+    "aliases": "zumo",
+    "favorite": false
+  },
+  {
+    "id": "c082",
+    "name": "Agua mineral",
+    "category": "Agua, pan y extras",
+    "price": 280,
+    "aliases": "agua",
+    "favorite": true
+  },
+  {
+    "id": "c083",
+    "name": "Agua con gas",
+    "category": "Agua, pan y extras",
+    "price": 320,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c084",
+    "name": "Pan",
+    "category": "Agua, pan y extras",
+    "price": 90,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c085",
+    "name": "Cardhu",
+    "category": "Licores",
+    "price": 1490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c086",
+    "name": "Chivas",
+    "category": "Licores",
+    "price": 1490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c087",
+    "name": "Jack Daniels",
+    "category": "Licores",
+    "price": 1490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c088",
+    "name": "Johnnie Walker Negra",
+    "category": "Licores",
+    "price": 1490,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c089",
+    "name": "Johnnie Walker Roja",
+    "category": "Licores",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c090",
+    "name": "Ballantines",
+    "category": "Licores",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c091",
+    "name": "J.B.",
+    "category": "Licores",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c092",
+    "name": "White Label",
+    "category": "Licores",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c093",
+    "name": "DYC",
+    "category": "Licores",
+    "price": 1050,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c094",
+    "name": "Magno (cubalibre)",
+    "category": "Licores",
+    "price": 1100,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c095",
+    "name": "Duque de Alba",
+    "category": "Licores",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c096",
+    "name": "Licor 43 (combinado)",
+    "category": "Licores",
+    "price": 1100,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c097",
+    "name": "Beefeater",
+    "category": "Licores",
+    "price": 1100,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c098",
+    "name": "Larios",
+    "category": "Licores",
+    "price": 1050,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c099",
+    "name": "Brugal",
+    "category": "Licores",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c100",
+    "name": "Cacique",
+    "category": "Licores",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c101",
+    "name": "Bacardí",
+    "category": "Licores",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c102",
+    "name": "Orujo hierbas",
+    "category": "Licores",
+    "price": 450,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c103",
+    "name": "Orujo Blanco",
+    "category": "Licores",
+    "price": 450,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c104",
+    "name": "Tequila",
+    "category": "Licores",
+    "price": 790,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c105",
+    "name": "Martini Blanco / Rojo",
+    "category": "Licores",
+    "price": 390,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c106",
+    "name": "Absolut",
+    "category": "Licores",
+    "price": 1290,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c107",
+    "name": "Pacharán",
+    "category": "Licores",
+    "price": 790,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c108",
+    "name": "Baileys",
+    "category": "Licores",
+    "price": 590,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c109",
+    "name": "Nestea",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "neste",
+    "favorite": true
+  },
+  {
+    "id": "c110",
+    "name": "Coca-Cola",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "coca cola",
+    "favorite": false
+  },
+  {
+    "id": "c111",
+    "name": "Schweppes",
+    "category": "Refrescos",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c112",
+    "name": "Zumo de naranja",
+    "category": "Zumos",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c113",
+    "name": "Zumo de piña",
+    "category": "Zumos",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c114",
+    "name": "Zumo de melocotón",
+    "category": "Zumos",
+    "price": 340,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c115",
+    "name": "Cortado",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "cort",
+    "favorite": true
+  },
+  {
+    "id": "c116",
+    "name": "Espresso",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "expreso espeso",
+    "favorite": true
+  },
+  {
+    "id": "c117",
+    "name": "Café con leche",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "",
+    "favorite": true
+  },
+  {
+    "id": "c118",
+    "name": "Té verde",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "verde",
+    "favorite": true
+  },
+  {
+    "id": "c119",
+    "name": "Manzanilla (infusión)",
+    "category": "Cafés e infusiones",
+    "price": null,
+    "aliases": "manzanilla",
+    "favorite": true
+  },
+  {
+    "id": "c120",
+    "name": "Doble",
+    "category": "Cervezas",
+    "price": null,
+    "aliases": "",
+    "favorite": true
+  },
+  {
+    "id": "c121",
+    "name": "Doble sin alcohol limón",
+    "category": "Cervezas",
+    "price": null,
+    "aliases": "",
+    "favorite": false
+  },
+  {
+    "id": "c122",
+    "name": "Zumo de tomate",
+    "category": "Zumos",
+    "price": null,
+    "aliases": "zumo tom",
+    "favorite": true
+  }
+]
